@@ -1,0 +1,7 @@
+Run 1 — noaug
+kimg 0    : FID = 228.66
+kimg 200  : FID = 4.30
+kimg 400  : FID = 4.29
+kimg 600  : FID = 4.22
+kimg 800  : FID = 3.91
+kimg 1000 : FID = 4.28
