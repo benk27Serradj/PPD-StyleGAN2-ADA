@@ -1,0 +1,3 @@
+{"results": {"fid50k_full": 229.10096402283764}, "metric": "fid50k_full", "total_time": 495.89756512641907, "total_time_str": "8m 16s", "num_gpus": 1, "snapshot_pkl": "network-snapshot-000000.pkl", "timestamp": 1776037267.4423559}
+{"results": {"fid50k_full": 64.58568612064434}, "metric": "fid50k_full", "total_time": 477.4688549041748, "total_time_str": "7m 57s", "num_gpus": 1, "snapshot_pkl": "network-snapshot-000800.pkl", "timestamp": 1776078109.710937}
+{"results": {"fid50k_full": 222.83182062276256}, "metric": "fid50k_full", "total_time": 550.0214145183563, "total_time_str": "9m 10s", "num_gpus": 1, "snapshot_pkl": "network-snapshot-001000.pkl", "timestamp": 1776088892.833042}
