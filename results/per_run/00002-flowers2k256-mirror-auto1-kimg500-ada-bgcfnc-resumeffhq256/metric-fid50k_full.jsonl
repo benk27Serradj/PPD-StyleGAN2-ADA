@@ -1,0 +1,6 @@
+{"results": {"fid50k_full": 269.3472669199253}, "metric": "fid50k_full", "total_time": 483.49901247024536, "total_time_str": "8m 03s", "num_gpus": 1, "snapshot_pkl": "network-snapshot-000000.pkl", "timestamp": 1776401881.2370946}
+{"results": {"fid50k_full": 22.062960597878106}, "metric": "fid50k_full", "total_time": 483.72564601898193, "total_time_str": "8m 04s", "num_gpus": 1, "snapshot_pkl": "network-snapshot-000100.pkl", "timestamp": 1776402805.9748685}
+{"results": {"fid50k_full": 19.0704643320488}, "metric": "fid50k_full", "total_time": 481.9172716140747, "total_time_str": "8m 02s", "num_gpus": 1, "snapshot_pkl": "network-snapshot-000200.pkl", "timestamp": 1776403730.0906684}
+{"results": {"fid50k_full": 17.713735142913794}, "metric": "fid50k_full", "total_time": 481.31036710739136, "total_time_str": "8m 01s", "num_gpus": 1, "snapshot_pkl": "network-snapshot-000300.pkl", "timestamp": 1776404652.2426627}
+{"results": {"fid50k_full": 17.030338694719195}, "metric": "fid50k_full", "total_time": 481.6329605579376, "total_time_str": "8m 02s", "num_gpus": 1, "snapshot_pkl": "network-snapshot-000400.pkl", "timestamp": 1776405573.8152852}
+{"results": {"fid50k_full": 16.41743987644262}, "metric": "fid50k_full", "total_time": 479.364511013031, "total_time_str": "7m 59s", "num_gpus": 1, "snapshot_pkl": "network-snapshot-000500.pkl", "timestamp": 1776406493.264204}
