@@ -1,5 +1,5 @@
 # Experiment 2 — Augmentation Strategy Comparison
-**Author:** Nadir Hamou Mohamed  
+**Author:** Mohamed Hamou (Nadir)  
 **Hardware:** RTX 3060 Mobile 6GB | Ubuntu 22.04 | PyTorch 2.4.1+cu121  
 
 ## Research Question
