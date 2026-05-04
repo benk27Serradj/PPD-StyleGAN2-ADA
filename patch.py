@@ -1,0 +1,5 @@
+f = open('generate.py').read() 
+f = f.replace("torch.device('cuda')", "torch.device('cpu')") 
+f = f.replace("G = legacy.load_network_pkl(f)['G_ema'].to(device) # type: ignore", "G = legacy.load_network_pkl(f)['G_ema'].to(device).float() # type: ignore") 
+f = f.replace("img = G(z, label, truncation_psi=truncation_psi, noise_mode=noise_mode)", "img = G.synthesis(G.mapping(z, label, truncation_psi=truncation_psi), noise_mode=noise_mode, force_fp32=True)") 
+open('generate.py', 'w').write(f) 
